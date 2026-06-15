@@ -22,7 +22,7 @@
 
 ### 線上版
 
-https://Arielyao.github.io/focus-timer-tools/focus-timer.html
+[https://arielyao.github.io/focus-timer-tools/focus-timer.html](https://arielyao.github.io/focus-timer-tools/focus-timer.html)
 
 ## 注意事項
 
